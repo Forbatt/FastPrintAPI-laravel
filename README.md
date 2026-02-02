@@ -57,7 +57,7 @@ Ikuti langkah-langkah berikut untuk menjalankan aplikasi di komputer lokal:
     - Buat database baru di phpMyAdmin.
     - Import file SQL yang telah disediakan.
     - **Lokasi File:** File database terdapat di dalam folder:
-      📂 `import database/fastprint_db.sql`
+      `import database/fastprint_db.sql`
 
 6.  **Jalankan Server**
     ```bash
