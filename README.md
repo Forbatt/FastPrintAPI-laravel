@@ -19,7 +19,7 @@ Aplikasi ini memiliki fitur CRUD lengkap dan integrasi API pihak ketiga:
     - Notifikasi (Flash Message) sukses saat data berhasil disimpan atau dihapus.
 
 ## Teknologi yang Digunakan
-- **Backend:** Laravel 11 / PHP 8.2+
+- **Backend:** Laravel 12 / PHP 8.2+
 - **Frontend:** Blade Template + Bootstrap 5
 - **Database:** MySQL
 - **HTTP Client:** cURL / Guzzle (untuk API Request)
